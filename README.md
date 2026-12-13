@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="astr4liteEx's GitHub profile" src="dark_mode.svg" />
+</picture>
+
 ## Tools
 
 A set of small Linux command-line tools for penetration-testing work: reading
